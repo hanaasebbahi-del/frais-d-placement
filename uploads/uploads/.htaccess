@@ -1,4 +1,0 @@
-# Interdit tout accès direct aux fichiers du dossier uploads (Apache 2.4).
-# Les justificatifs sont servis uniquement par employe/telecharger.php,
-# après vérification des droits de l'utilisateur.
-Require all denied
